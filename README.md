@@ -1,4 +1,4 @@
-# PyroNova
+<h1 align="center"><img src="frontend/public/pyronovalogo-removebg-preview.png" alt="PyroNova logo" height="72"> PyroNova</h1>
 
 **AI-powered fire safety insights from microgravity combustion data.**
 NASA Space Apps Challenge Cairo 2026, challenge *Flame in Freefall*.
